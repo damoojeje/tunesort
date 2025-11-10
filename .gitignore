@@ -1,0 +1,92 @@
+# Music Library Auto-Sorter - Git Ignore File
+
+# Log files
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+._*
+
+# Test files and directories
+test_music/
+test_unsorted/
+*.test
+
+# Personal configuration (if customized)
+config.json
+config/personal_*.json
+
+# v1.0 files with hardcoded paths (deprecated - use v2.0)
+music_sorter.py
+music_sorter.py.backup
+sort_music.sh
+README.md
+QUICK_START.txt
+SUMMARY.txt
+INSTALL.md
+PACKAGE_CONTENTS.md
+GITHUB_SETUP.md
+INSTALL_MUTAGEN.txt
+
+# Local audit files
+SECURITY_AUDIT.txt
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Documentation build
+docs/_build/
+site/
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+temp/
+tmp/

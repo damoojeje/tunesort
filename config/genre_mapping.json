@@ -1,0 +1,299 @@
+{
+  "_comment": "Comprehensive Genre Mapping - Covers 18 major music categories",
+  "_instructions": "Copy categories you want to 'genre_mapping.json' or add your own",
+
+  "categories": {
+    "African": {
+      "genres": [
+        "afrobeat", "afrobeats", "afropop", "afro", "highlife", "nigerian",
+        "african", "naija", "yoruba", "igbo", "hausa", "makossa", "soukous",
+        "kwaito", "gqom", "amapiano", "juju", "fuji", "mbalax", "benga"
+      ],
+      "artists": [
+        "wizkid", "davido", "burna boy", "tiwa savage", "yemi alade", "p-square",
+        "psquare", "dbanj", "d'banj", "olamide", "flavour", "asa", "9ice",
+        "vector", "ice prince", "wande coal", "d'prince", "sauce kid", "terry g",
+        "djinee", "skales", "jaywon", "fela kuti", "king sunny ade", "2baba",
+        "diamond platnumz", "sauti sol", "nasty c", "cassper nyovest", "sarkodie"
+      ],
+      "keywords": [
+        "naija", "nija", "9ja", "lagos", "yoruba", "igbo", "hausa", "afro",
+        "african", "nigerian", "eko", "alanta", "ghana", "kenya", "south africa",
+        "tanzania", "senegal", "makossa", "amapiano"
+      ]
+    },
+
+    "Hip-Hop & R&B": {
+      "genres": [
+        "hip hop", "hip-hop", "rap", "r&b", "rnb", "trap", "drill", "grime",
+        "gangsta rap", "conscious rap", "southern hip hop", "east coast",
+        "west coast", "underground rap", "boom bap", "cloud rap", "emo rap"
+      ],
+      "artists": [
+        "drake", "j.cole", "j cole", "kendrick", "kendrick lamar", "rick ross",
+        "nicki minaj", "lil wayne", "kanye", "kanye west", "jay-z", "jay z",
+        "future", "weeknd", "the weeknd", "usher", "r kelly", "r. kelly",
+        "chris brown", "2 chainz", "ludacris", "fabolous", "tyga", "gucci mane",
+        "rocko", "sisqo", "juelz santana", "jadakiss", "notorious", "biggie",
+        "eminem", "50 cent", "nas", "tupac", "2pac", "snoop dogg", "dr dre",
+        "travis scott", "post malone", "juice wrld", "lil uzi vert", "migos",
+        "cardi b", "megan thee stallion", "doja cat", "sza", "beyonce"
+      ],
+      "keywords": [
+        "remix", "freestyle", "feat", "ft", "dj", "mixtape", "rap", "hip hop",
+        "r&b", "rnb", "trap", "drill", "cypher", "diss"
+      ]
+    },
+
+    "Gospel": {
+      "genres": [
+        "gospel", "christian", "worship", "praise", "contemporary christian",
+        "ccm", "christian rock", "christian pop", "christian rap", "gospel choir",
+        "southern gospel", "black gospel", "urban gospel"
+      ],
+      "artists": [
+        "hillsong", "hillsong united", "chris tomlin", "elevation worship",
+        "bethel music", "maverick city", "casting crowns", "mercyme", "third day",
+        "newsboys", "skillet", "toby mac", "lecrae", "kirk franklin",
+        "tasha cobbs", "travis greene", "sinach", "don moen", "cece winans",
+        "yolanda adams", "donnie mcclurkin", "fred hammond"
+      ],
+      "keywords": [
+        "gospel", "worship", "praise", "hallelujah", "jesus", "christ", "god",
+        "holy", "amen", "blessed", "prayer", "christian", "hymn", "spiritual"
+      ]
+    },
+
+    "Pop": {
+      "genres": [
+        "pop", "dance pop", "synth pop", "indie pop", "dream pop", "electropop",
+        "teen pop", "power pop", "soft pop", "europop", "j-pop", "c-pop"
+      ],
+      "artists": [
+        "taylor swift", "ariana grande", "billie eilish", "dua lipa", "ed sheeran",
+        "bruno mars", "justin bieber", "katy perry", "lady gaga", "rihanna",
+        "adele", "sam smith", "shawn mendes", "harry styles", "olivia rodrigo",
+        "selena gomez", "miley cyrus", "britney spears", "christina aguilera",
+        "madonna", "michael jackson", "prince"
+      ],
+      "keywords": [
+        "pop", "chart", "top 40", "hit", "single", "radio", "mainstream"
+      ]
+    },
+
+    "Rock": {
+      "genres": [
+        "rock", "classic rock", "hard rock", "soft rock", "alternative rock",
+        "indie rock", "punk rock", "progressive rock", "psychedelic rock",
+        "garage rock", "post-rock", "grunge", "britpop", "glam rock"
+      ],
+      "artists": [
+        "led zeppelin", "pink floyd", "the beatles", "queen", "rolling stones",
+        "ac/dc", "guns n roses", "nirvana", "foo fighters", "linkin park",
+        "red hot chili peppers", "radiohead", "arctic monkeys", "the killers",
+        "green day", "blink 182", "coldplay", "imagine dragons", "muse"
+      ],
+      "keywords": [
+        "rock", "guitar", "band", "live", "concert", "riff", "grunge"
+      ]
+    },
+
+    "Metal": {
+      "genres": [
+        "metal", "heavy metal", "death metal", "black metal", "thrash metal",
+        "power metal", "doom metal", "metalcore", "nu metal", "folk metal",
+        "symphonic metal", "progressive metal", "groove metal"
+      ],
+      "artists": [
+        "metallica", "iron maiden", "slayer", "megadeth", "black sabbath",
+        "judas priest", "pantera", "slipknot", "system of a down", "tool",
+        "dream theater", "opeth", "children of bodom", "nightwish", "rammstein"
+      ],
+      "keywords": [
+        "metal", "thrash", "death", "doom", "black metal", "heavy", "brutal"
+      ]
+    },
+
+    "Electronic": {
+      "genres": [
+        "electronic", "edm", "house", "techno", "trance", "dubstep", "dnb",
+        "drum and bass", "ambient", "downtempo", "chillwave", "synthwave",
+        "electro", "progressive house", "deep house", "tech house", "hardstyle"
+      ],
+      "artists": [
+        "daft punk", "deadmau5", "avicii", "calvin harris", "david guetta",
+        "skrillex", "marshmello", "tiesto", "armin van buuren", "martin garrix",
+        "diplo", "major lazer", "zedd", "kygo", "flume", "odesza", "aphex twin"
+      ],
+      "keywords": [
+        "edm", "remix", "club", "dance", "rave", "festival", "drop", "beat"
+      ]
+    },
+
+    "Classical": {
+      "genres": [
+        "classical", "baroque", "romantic", "symphony", "opera", "chamber music",
+        "orchestral", "piano", "violin", "concerto", "sonata", "contemporary classical"
+      ],
+      "artists": [
+        "beethoven", "mozart", "bach", "chopin", "tchaikovsky", "vivaldi",
+        "handel", "brahms", "wagner", "debussy", "rachmaninoff", "yo-yo ma",
+        "itzhak perlman", "lang lang", "andre rieu"
+      ],
+      "keywords": [
+        "classical", "symphony", "concerto", "sonata", "opus", "orchestral",
+        "chamber", "piano", "violin", "opera"
+      ]
+    },
+
+    "Jazz": {
+      "genres": [
+        "jazz", "smooth jazz", "bebop", "swing", "fusion", "latin jazz",
+        "cool jazz", "hard bop", "free jazz", "jazz blues", "nu jazz"
+      ],
+      "artists": [
+        "miles davis", "john coltrane", "louis armstrong", "ella fitzgerald",
+        "billie holiday", "duke ellington", "charlie parker", "dizzy gillespie",
+        "herbie hancock", "chick corea", "pat metheny", "wynton marsalis"
+      ],
+      "keywords": [
+        "jazz", "swing", "bebop", "improvisation", "saxophone", "trumpet"
+      ]
+    },
+
+    "Blues & Easy Listening": {
+      "genres": [
+        "blues", "soul", "motown", "easy listening", "soft rock", "ballad",
+        "adult contemporary", "smooth jazz", "lounge", "bossa nova"
+      ],
+      "artists": [
+        "westlife", "backstreet boys", "celine dion", "enya", "michael bolton",
+        "whitney houston", "mariah carey", "boyz ii men", "lionel richie",
+        "bryan adams", "james blunt", "dido", "blue", "all-4-one", "joe",
+        "brandy", "wyclef jean", "bb king", "eric clapton", "stevie ray vaughan"
+      ],
+      "keywords": [
+        "ballad", "love song", "acoustic", "unplugged", "soul", "blues",
+        "easy listening", "soft", "smooth"
+      ]
+    },
+
+    "Country": {
+      "genres": [
+        "country", "country rock", "country pop", "bluegrass", "outlaw country",
+        "contemporary country", "alt-country", "americana"
+      ],
+      "artists": [
+        "johnny cash", "dolly parton", "willie nelson", "garth brooks",
+        "shania twain", "taylor swift", "carrie underwood", "luke bryan",
+        "blake shelton", "keith urban", "tim mcgraw", "faith hill"
+      ],
+      "keywords": [
+        "country", "nashville", "cowboy", "bluegrass", "honky tonk", "fiddle"
+      ]
+    },
+
+    "Latin": {
+      "genres": [
+        "latin", "salsa", "reggaeton", "bachata", "merengue", "cumbia",
+        "latin pop", "latin rock", "bossa nova", "samba", "mariachi", "tango"
+      ],
+      "artists": [
+        "shakira", "j balvin", "bad bunny", "daddy yankee", "ozuna", "maluma",
+        "luis fonsi", "enrique iglesias", "ricky martin", "marc anthony",
+        "carlos santana", "buena vista social club", "celia cruz"
+      ],
+      "keywords": [
+        "latin", "spanish", "salsa", "reggaeton", "bachata", "latino", "latina"
+      ]
+    },
+
+    "Reggae": {
+      "genres": [
+        "reggae", "dancehall", "dub", "ska", "rocksteady", "roots reggae",
+        "reggae fusion", "lovers rock"
+      ],
+      "artists": [
+        "bob marley", "peter tosh", "jimmy cliff", "toots and the maytals",
+        "shaggy", "sean paul", "damian marley", "ziggy marley", "buju banton",
+        "beenie man", "vybz kartel"
+      ],
+      "keywords": [
+        "reggae", "dancehall", "jamaica", "caribbean", "dub", "ska", "rasta"
+      ]
+    },
+
+    "K-Pop": {
+      "genres": [
+        "k-pop", "k-rock", "k-hip hop", "korean pop", "korean"
+      ],
+      "artists": [
+        "bts", "blackpink", "twice", "exo", "seventeen", "got7", "red velvet",
+        "nct", "stray kids", "itzy", "aespa", "enhypen", "txt", "ateez"
+      ],
+      "keywords": [
+        "kpop", "k-pop", "korean", "korea", "seoul", "hallyu", "idol"
+      ]
+    },
+
+    "Bollywood": {
+      "genres": [
+        "bollywood", "indian", "hindi", "tamil", "telugu", "punjabi",
+        "bhangra", "filmi", "indian classical"
+      ],
+      "artists": [
+        "arijit singh", "shreya ghoshal", "sonu nigam", "ar rahman",
+        "lata mangeshkar", "kishore kumar", "asha bhosle", "daler mehndi"
+      ],
+      "keywords": [
+        "bollywood", "indian", "hindi", "tamil", "telugu", "punjabi", "bhangra"
+      ]
+    },
+
+    "Seasonal": {
+      "genres": [
+        "christmas", "holiday", "seasonal", "christmas music", "holiday music"
+      ],
+      "artists": [
+        "mariah carey", "josh groban", "frank sinatra", "perry como",
+        "don moen", "bing crosby", "nat king cole", "michael buble"
+      ],
+      "keywords": [
+        "christmas", "xmas", "jingle", "santa", "noel", "holiday", "carol",
+        "silent night", "away in a manger", "o holy night", "feliz navidad"
+      ]
+    },
+
+    "Soundtracks": {
+      "genres": [
+        "soundtrack", "film score", "movie soundtrack", "ost", "game soundtrack",
+        "musical", "broadway", "original soundtrack"
+      ],
+      "artists": [
+        "hans zimmer", "john williams", "ennio morricone", "howard shore",
+        "danny elfman", "alan silvestri", "james horner"
+      ],
+      "keywords": [
+        "soundtrack", "ost", "score", "theme", "movie", "film", "game", "musical"
+      ]
+    },
+
+    "Compilations": {
+      "genres": ["various", "compilation", "mixed", "unknown"],
+      "artists": [],
+      "keywords": ["compilation", "various artists", "mixed", "collection"]
+    }
+  },
+
+  "junk_files": [
+    "desktop.ini", "thumbs.db", "albumart", ".ds_store", ".dat",
+    "bbthumbs.dat", "folder.jpg", "albumartsmall.jpg",
+    ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp",
+    "cover.jpg", "front.jpg", "back.jpg", ".nfo", ".m3u", ".pls"
+  ],
+
+  "supported_formats": [
+    ".mp3", ".m4a", ".flac", ".wav", ".ogg", ".aac", ".wma",
+    ".opus", ".ape", ".alac", ".dsd", ".dsf"
+  ]
+}

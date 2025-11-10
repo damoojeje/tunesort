@@ -1,0 +1,59 @@
+{
+  "_comment": "Music Library Auto-Sorter Configuration File",
+  "_instructions": "Copy this file to 'config.json' and customize for your setup",
+
+  "paths": {
+    "music_library": "/path/to/your/Music",
+    "unsorted_folder": "/path/to/your/Music/Unsorted",
+    "log_directory": "./logs"
+  },
+
+  "categories": {
+    "_enabled": true,
+    "_comment": "Add/remove categories as needed. The tool will create these folders automatically.",
+    "folders": [
+      "African",
+      "Hip-Hop & R&B",
+      "Gospel",
+      "Blues & Easy Listening",
+      "Pop",
+      "Rock",
+      "Metal",
+      "Electronic",
+      "Classical",
+      "Jazz",
+      "Country",
+      "Latin",
+      "Reggae",
+      "K-Pop",
+      "Bollywood",
+      "Seasonal",
+      "Soundtracks",
+      "Compilations"
+    ]
+  },
+
+  "sorting": {
+    "use_metadata": true,
+    "use_filename_analysis": true,
+    "default_category": "Compilations",
+    "case_sensitive": false,
+    "create_artist_folders": false,
+    "create_album_folders": false
+  },
+
+  "file_handling": {
+    "move_files": true,
+    "delete_duplicates": true,
+    "handle_junk_files": "delete",
+    "handle_image_files": "delete",
+    "handle_conflicts": "rename"
+  },
+
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "console_output": true,
+    "create_summary": true
+  }
+}
