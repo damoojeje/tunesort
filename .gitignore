@@ -44,7 +44,7 @@ config/personal_*.json
 music_sorter.py
 music_sorter.py.backup
 sort_music.sh
-README.md
+README_v1.md
 QUICK_START.txt
 SUMMARY.txt
 INSTALL.md
